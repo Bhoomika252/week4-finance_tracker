@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Personal Finance Tracker
 
 ## Project Description
@@ -18,3 +19,6 @@ Features:
 ## Run
 
 python run.py
+=======
+# week4-finance_tracker
+>>>>>>> 58cc92397705675f95f9d5004740e9f7a778167d
