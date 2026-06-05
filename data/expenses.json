@@ -1,0 +1,26 @@
+[
+    {
+        "date": "2010-06-12",
+        "amount": 5000.0,
+        "category": "Food",
+        "description": "household items"
+    },
+    {
+        "date": "2026-03-14",
+        "amount": 2000.0,
+        "category": "Transport",
+        "description": "shimoga to banglore train"
+    },
+    {
+        "date": "2026-06-01",
+        "amount": 6000.0,
+        "category": "Health",
+        "description": "cold and fever"
+    },
+    {
+        "date": "2026-05-31",
+        "amount": 500.0,
+        "category": "Entertainment",
+        "description": "mobile recharge"
+    }
+]
