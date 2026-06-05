@@ -1,24 +1,36 @@
-<<<<<<< HEAD
 # Personal Finance Tracker
 
-## Project Description
+A Python-based Personal Finance Tracker that helps users manage expenses, categorize spending, generate reports, export data to CSV, and maintain backups.
 
-A personal finance tracker built using Python.
+## Features
 
-Features:
-- Add Expenses
-- View Expenses
-- Search Expenses
-- Monthly Reports
-- Category Breakdown
-- Statistics
-- Export to CSV
-- Backup Data
-- JSON Storage
+* Add and manage expenses
+* Category-wise expense tracking
+* Monthly reports
+* Statistics and spending analysis
+* JSON data storage
+* CSV export
+* Backup and restore functionality
+* Modular Python project structure
 
-## Run
+## Technologies Used
 
+* Python
+* JSON
+* CSV
+* Object-Oriented Programming (OOP)
+
+## Run the Project
+
+```bash
 python run.py
-=======
-# week4-finance_tracker
->>>>>>> 58cc92397705675f95f9d5004740e9f7a778167d
+```
+
+## Project Structure
+
+* `expense.py` – Expense model
+* `expense_manager.py` – Expense management logic
+* `file_handler.py` – JSON/CSV operations
+* `reports.py` – Reports and statistics
+* `utils.py` – Validation utilities
+* `main.py` – Main application menu
